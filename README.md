@@ -69,6 +69,39 @@ sign, book, or menu photo.
 - User accounts / cloud sync across devices.
 - Android or web client.
 
+## Build
+
+1. Install XcodeGen and CocoaPods:
+   ```
+   brew install xcodegen cocoapods
+   ```
+2. Copy `Secrets.xcconfig.example` to `Secrets.xcconfig` and fill in your Azure
+   keys/regions (Speech, Vision, Translator). `Secrets.xcconfig` is gitignored.
+3. Generate the Xcode project, then install the Speech SDK pod:
+   ```
+   xcodegen generate
+   pod install
+   ```
+4. Open `ptkw.xcworkspace` (not the `.xcodeproj`) in Xcode, or build from CLI:
+   ```
+   xcodebuild -workspace ptkw.xcworkspace -scheme ptkw \
+     -destination 'platform=iOS Simulator,name=iPhone 15' build
+   ```
+5. Run tests:
+   ```
+   xcodebuild test -workspace ptkw.xcworkspace -scheme ptkw \
+     -destination 'platform=iOS Simulator,name=iPhone 15'
+   ```
+
+### Speech SDK
+
+The Microsoft Cognitive Services Speech SDK for iOS is distributed only via
+CocoaPods (`MicrosoftCognitiveServicesSpeech-iOS`). Re-run `pod install`
+whenever you regenerate the project with `xcodegen generate`.
+
 ## Status
 
-Early planning.
+v1 scaffolding in place: shared Azure layer (Speech, Vision, Translator),
+SwiftData history, TextMode/PhotoMode/History/Settings tabs, unit tests for
+parsing and view models. Smoke-testable on device once `Secrets.xcconfig` is
+filled in.

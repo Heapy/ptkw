@@ -1,0 +1,19 @@
+appId: io.heapy.ptkw
+---
+- launchApp:
+    clearState: true
+- tapOn: Photo
+- assertVisible: Photo
+- assertVisible: No image
+- assertVisible: Library
+- tapOn: History
+- assertVisible: History
+- assertVisible: No history yet
+- tapOn: Settings
+- assertVisible: Settings
+- assertVisible: Target languages
+- assertVisible: Portuguese
+- assertVisible: Russian
+- assertVisible: English
+- assertVisible: Portuguese voice
+- assertVisible: Clear history

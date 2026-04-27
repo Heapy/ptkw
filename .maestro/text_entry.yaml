@@ -1,0 +1,12 @@
+appId: io.heapy.ptkw
+---
+- launchApp:
+    clearState: true
+- tapOn: "Digite em português…"
+- inputText: "Olá mundo"
+- tapOn: Open
+- assertVisible: Phrase
+- assertVisible: Voice
+- assertVisible: Speak
+- assertVisible:
+    text: "Rate:.*"

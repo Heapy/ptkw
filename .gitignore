@@ -1,0 +1,28 @@
+# Xcode
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+build/
+
+# Swift Package Manager
+Packages/
+Package.resolved
+.swiftpm/
+
+# CocoaPods
+Pods/
+# Podfile.lock SHOULD be committed; leaving it tracked.
+
+# Secrets
+Secrets.xcconfig
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/

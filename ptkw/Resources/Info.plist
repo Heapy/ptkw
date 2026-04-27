@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AZURE_SPEECH_KEY</key>
+	<string>$(AZURE_SPEECH_KEY)</string>
+	<key>AZURE_SPEECH_REGION</key>
+	<string>$(AZURE_SPEECH_REGION)</string>
+	<key>AZURE_TRANSLATOR_KEY</key>
+	<string>$(AZURE_TRANSLATOR_KEY)</string>
+	<key>AZURE_TRANSLATOR_REGION</key>
+	<string>$(AZURE_TRANSLATOR_REGION)</string>
+	<key>AZURE_VISION_ENDPOINT</key>
+	<string>$(AZURE_VISION_ENDPOINT)</string>
+	<key>AZURE_VISION_KEY</key>
+	<string>$(AZURE_VISION_KEY)</string>
+	<key>AZURE_OPENAI_ENDPOINT</key>
+	<string>$(AZURE_OPENAI_ENDPOINT)</string>
+	<key>AZURE_OPENAI_KEY</key>
+	<string>$(AZURE_OPENAI_KEY)</string>
+	<key>AZURE_OPENAI_DEPLOYMENT</key>
+	<string>$(AZURE_OPENAI_DEPLOYMENT)</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Used to capture Portuguese text for pronunciation.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Used to pick images containing Portuguese text.</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+</dict>
+</plist>

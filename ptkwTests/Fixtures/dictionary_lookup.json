@@ -1,0 +1,14 @@
+[
+  {
+    "normalizedSource": "comer",
+    "displaySource": "comer",
+    "translations": [
+      { "normalizedTarget": "to eat",  "displayTarget": "to eat",  "posTag": "VERB", "confidence": 0.85, "prefixWord": "", "backTranslations": [] },
+      { "normalizedTarget": "eat",     "displayTarget": "eat",     "posTag": "VERB", "confidence": 0.70, "prefixWord": "", "backTranslations": [] },
+      { "normalizedTarget": "dine",    "displayTarget": "dine",    "posTag": "VERB", "confidence": 0.40, "prefixWord": "", "backTranslations": [] },
+      { "normalizedTarget": "consume", "displayTarget": "consume", "posTag": "VERB", "confidence": 0.30, "prefixWord": "", "backTranslations": [] },
+      { "normalizedTarget": "feed",    "displayTarget": "feed",    "posTag": "VERB", "confidence": 0.20, "prefixWord": "", "backTranslations": [] },
+      { "normalizedTarget": "bite",    "displayTarget": "bite",    "posTag": "VERB", "confidence": 0.10, "prefixWord": "", "backTranslations": [] }
+    ]
+  }
+]

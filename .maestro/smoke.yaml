@@ -1,0 +1,8 @@
+appId: io.heapy.ptkw
+---
+- launchApp:
+    clearState: true
+- assertVisible: Text
+- assertVisible: Phrase
+- assertVisible: From
+- assertVisible: Open

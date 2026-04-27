@@ -1,0 +1,62 @@
+{
+  "modelVersion": "2023-10-01",
+  "metadata": { "width": 1000, "height": 500 },
+  "readResult": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "text": "Obrigado amigo",
+            "words": [
+              {
+                "text": "Obrigado",
+                "boundingPolygon": [
+                  {"x": 100, "y": 50},
+                  {"x": 300, "y": 50},
+                  {"x": 300, "y": 100},
+                  {"x": 100, "y": 100}
+                ],
+                "confidence": 0.99
+              },
+              {
+                "text": "amigo",
+                "boundingPolygon": [
+                  {"x": 320, "y": 50},
+                  {"x": 500, "y": 50},
+                  {"x": 500, "y": 100},
+                  {"x": 320, "y": 100}
+                ],
+                "confidence": 0.98
+              }
+            ]
+          },
+          {
+            "text": "bom dia",
+            "words": [
+              {
+                "text": "bom",
+                "boundingPolygon": [
+                  {"x": 100, "y": 150},
+                  {"x": 200, "y": 150},
+                  {"x": 200, "y": 200},
+                  {"x": 100, "y": 200}
+                ],
+                "confidence": 0.97
+              },
+              {
+                "text": "dia",
+                "boundingPolygon": [
+                  {"x": 220, "y": 150},
+                  {"x": 320, "y": 150},
+                  {"x": 320, "y": 200},
+                  {"x": 220, "y": 200}
+                ],
+                "confidence": 0.96
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
